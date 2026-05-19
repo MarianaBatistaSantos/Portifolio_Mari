@@ -5,26 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>document</title>
     <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300&family=Bodoni+Moda:wght@400&family=DM+Serif+Display&display=swap" rel="stylesheet"></head>
 <body>
-
+    <div class="fundo_acima">
     <div class="hero">
         <a href="#contact">Contact</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#about">About me</a>
     </div>
+    </div>
 
     <div class="language">
         <button onclick="changelanguage('pt')">Português-Brasil</button>
         <button onclick="changelanguage('en')">English</button>
     </div>
-        
     
+    
+    <div class="container_superior">
     <div class="parte_superior_dois">
-        <h1>foto minha aqui</h1>
+        <img src="foto.png" alt="Foto de Mariana" />
     </div>
-   
+    <div class="parte_superior_dois_lado">
+        <h1>Mariana Batista dos Santos</h1>
+        <p>Transformo ideias em código. | I turn ideas into code.</p>
+        <p>Full-Stack · PUCPR · Inglês C1</p>
+    </div>
+    </div>
+
+
+    <div class="quebra_pagina">
+        <div class="ornamento">— — ✦ — —</div>
+    </div>
+
+    <div class="igual_contato">
+        <br>
+    </div>
+
+
+
     <div id="about" class="about">
         <h1>Sobre mim</h1>
         <br>
@@ -47,10 +67,35 @@
         </div>
     </div>
 
+   
     <div id="contact" class="contact">
-        <div id="contact_text">
-            <h1>meu contato</h1>
+    <div id="contact_text">
+        <div class="bloco_contato">
+            <div class="linkedin">
+                <h1>LinkedIn</h1>
+                <a href="https://www.linkedin.com/in/mariana-batista-dos-santos-bb0160343/" target="_blank">
+                    <i class="fa-brands fa-linkedin fa-10x"></i>
+                </a>
+            </div>
+            <div class="email">
+                <h1>Email</h1>
+                <p>mariana.batista.santos29@gmail.com</p>
+                <br>
+                <form action="https://formspree.io/f/mdajkozj" method="POST">
+                    <input type="text" name="nome" placeholder="Your name" required />
+                    <input type="email" name="email" placeholder="Your email" required />
+                    <textarea name="mensagem" placeholder="Your message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+            <div class="github">
+                <h1>GitHub</h1>
+                <a href="https://github.com/MarianaBatistaSantos" target="_blank">
+                    <i class="fa-brands fa-github fa-10x"></i>
+                </a>
+            </div>
         </div>
+    </div>
     </div>
 
     <script src="javascrip.js" defer></script>

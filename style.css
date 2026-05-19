@@ -10,13 +10,42 @@ html {
 
 body {
     background-color: #743014;
-    color: #743014;
+    color: #442D1C;
+}
+
+.contact {
+    background-image: url(fundo.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.igual_contato {
+    position: relative;
+    height: 300px;
+}
+
+.igual_contato::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(fundo.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transform: scaleY(-1);
+    z-index: 0;
+}
+
+.igual_contato > * {
+    position: relative;
+    z-index: 1;
 }
 
 .hero {
     background-color: #E8D1A7;
     padding: 20px;
-    margin-bottom: 20px;
     display: flex;
     flex-direction: row-reverse;
     position: relative
@@ -24,7 +53,7 @@ body {
 }
 
 a {
-    background-color: #743014;
+    background-color: #442D1C;
     color: #E8D1A7;
     border: none;
     padding: 10px 20px;
@@ -36,16 +65,14 @@ a {
 }
 
 .language {
-    padding: 20px;
-    border-radius: 20px;
-    margin-bottom: 5px;
     display: flex;
     gap: 10px;
+    background-color: #84592B;
 }
 
 button {
-    background-color: #E8D1A7;
-    color: #743014;
+    background-color: #84592B;
+    color: #E8D1A7;
     border: none;
     padding: 10px 20px;
     margin: 5px;
@@ -54,18 +81,65 @@ button {
     position: center;
 }
 
-.parte_superior_dois {
-    background-color: #E8D1A7;
+.container_superior {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
     padding: 20px;
+    background-color: #84592B;
+}
+
+.parte_superior_dois {
+    background-image: url(fundo_para_minha_foto.svg);
     border-radius: 20px;
     margin-bottom: 30px;
     margin-left: 5%;
-    width: 50%;
-    height: 500px;
+    width: 24.5%;
+    height: 547px;
+}
+
+.parte_superior_dois_lado {
+    border-radius: 20px;
+    margin-top: 20px;
+    color: #E8D1A7;
+    background-color: transparent;
+}
+
+.parte_superior_dois_lado h1 {
+    font-size: 100px;
+    font-family: 'Josefin Sans', serif;
+    margin-bottom: 30px;
+    margin-left: 5%;
+}
+
+.parte_superior_dois_lado p {
+    font-size: 24px;
+    line-height: 1.6;
+    margin-left: 5%;
+}
+
+img {
+    border-radius: 20px;
+}
+
+
+.quebra_pagina {
+    background-color: #C9A87C;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ornamento {
+    color: #743014;
+    letter-spacing: 4px;
+    font-size: 40px;
 }
 
 .about {
-    background-color: #E8D1A7;
+    background-image: url(fundos_blocos.svg);
     padding: 20px;
     border-radius: 20px;
     margin-bottom: 30px;
@@ -79,7 +153,7 @@ button {
 }
 
 .skills {
-    background-color: #E8D1A7;
+    background-image: url(fundos_blocos.svg);
     padding: 20px;
     border-radius: 20px;
     margin-bottom: 30px;
@@ -89,7 +163,8 @@ button {
 }
 
 .projects {
-    background-color: #E8D1A7;
+
+    background-image: url(fundos_blocos.svg);
     padding: 20px;
     border-radius: 20px;
     margin-bottom: 30px;
@@ -109,3 +184,45 @@ button {
 
     
 }
+
+
+.bloco_contato {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.linkedin, .email, .github {
+    background-color: #442D1C;
+    color: #E8D1A7;
+    padding: 20px;
+    border-radius: 20px;
+    flex: 1;
+    max-width: 300px;
+}
+
+.email input, .email textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #E8D1A7;
+    color: #442D1C;
+}
+
+.email button {
+    width: 100%;
+    background-color: #E8D1A7;
+    color: #442D1C;
+}
+
+.linkedin, .github {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
